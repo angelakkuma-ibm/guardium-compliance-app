@@ -1,0 +1,323 @@
+@use '@carbon/react/scss/spacing' as *;
+@use '@carbon/react/scss/theme' as *;
+@use '@carbon/react/scss/type' as *;
+
+.day0-day2-tearsheet {
+  // Trial Banner
+  .trial-banner {
+    background: linear-gradient(90deg, #f6f2ff 0%, #e8daff 100%);
+    border-bottom: 2px solid #8a3ffc;
+    padding: $spacing-05;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: -$spacing-05 -$spacing-05 $spacing-06 -$spacing-05;
+  }
+
+  .trial-info {
+    display: flex;
+    align-items: center;
+    gap: $spacing-03;
+  }
+
+  .trial-text {
+    @include type-style('body-compact-01');
+    
+    strong {
+      font-weight: 600;
+      color: #8a3ffc;
+    }
+  }
+
+  .trial-actions {
+    display: flex;
+    gap: $spacing-03;
+  }
+
+  // Day Tabs
+  .day-tabs {
+    display: flex;
+    gap: $spacing-03;
+    border-bottom: 1px solid $border-subtle;
+    margin-bottom: $spacing-06;
+  }
+
+  .day-tab {
+    @include type-style('body-compact-01');
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    padding: $spacing-04 $spacing-05;
+    cursor: pointer;
+    font-weight: 600;
+    color: $text-secondary;
+    transition: all 0.2s;
+
+    &:hover {
+      background: $layer-hover;
+      color: $text-primary;
+    }
+
+    &.active {
+      border-bottom-color: $link-primary;
+      color: $link-primary;
+    }
+  }
+
+  // Day Content
+  .day-content {
+    padding-bottom: $spacing-07;
+  }
+
+  // Hero Section
+  .hero-section {
+    background: linear-gradient(135deg, #0f62fe 0%, #0353e9 100%);
+    color: $text-on-color;
+    padding: $spacing-07;
+    border-radius: 4px;
+    margin-bottom: $spacing-06;
+
+    h3 {
+      @include type-style('heading-04');
+      margin-bottom: $spacing-03;
+    }
+
+    p {
+      @include type-style('body-long-01');
+      opacity: 0.9;
+    }
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: $spacing-07;
+    margin-top: $spacing-06;
+  }
+
+  .hero-stat {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-stat-value {
+    @include type-style('heading-05');
+    font-weight: 300;
+    margin-bottom: $spacing-02;
+  }
+
+  .hero-stat-label {
+    @include type-style('label-01');
+    opacity: 0.9;
+  }
+
+  // Section
+  .section {
+    margin-bottom: $spacing-06;
+
+    h4 {
+      @include type-style('heading-03');
+      margin-bottom: $spacing-03;
+      display: flex;
+      align-items: center;
+      gap: $spacing-02;
+    }
+  }
+
+  .section-description {
+    @include type-style('body-long-01');
+    color: $text-secondary;
+    margin-bottom: $spacing-05;
+  }
+
+  // Report List
+  .report-list {
+    background: $layer;
+    border: 1px solid $border-subtle;
+  }
+
+  .report-item {
+    padding: $spacing-05;
+    border-bottom: 1px solid $border-subtle;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    &.highlight {
+      background: $layer-accent;
+    }
+  }
+
+  .report-info {
+    flex: 1;
+
+    h6 {
+      @include type-style('heading-compact-01');
+      margin-bottom: $spacing-02;
+    }
+
+    p {
+      @include type-style('body-compact-01');
+      color: $text-secondary;
+    }
+  }
+
+  // Stats Grid
+  .stats-grid {
+    margin-bottom: $spacing-06;
+    row-gap: $spacing-05;
+  }
+
+  .stat-card {
+    background: $layer;
+    border: 1px solid $border-subtle;
+    padding: $spacing-05;
+    text-align: center;
+  }
+
+  .stat-value {
+    @include type-style('heading-05');
+    font-weight: 300;
+    color: $link-primary;
+    margin-bottom: $spacing-03;
+  }
+
+  .stat-label {
+    @include type-style('label-01');
+    color: $text-secondary;
+  }
+
+  // Database List
+  .db-list {
+    background: $layer;
+    border: 1px solid $border-subtle;
+  }
+
+  .db-item {
+    padding: $spacing-05;
+    border-bottom: 1px solid $border-subtle;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    &.highlight {
+      background: $layer-accent;
+    }
+  }
+
+  .db-info {
+    flex: 1;
+
+    h6 {
+      @include type-style('heading-compact-01');
+      margin-bottom: $spacing-02;
+    }
+
+    p {
+      @include type-style('body-compact-01');
+      color: $text-secondary;
+    }
+  }
+
+  .db-meta {
+    display: flex;
+    gap: $spacing-03;
+    align-items: center;
+    @include type-style('body-compact-01');
+    color: $text-secondary;
+  }
+
+  // Quote
+  .quote {
+    background: $layer-accent;
+    border-left: 4px solid $link-primary;
+    padding: $spacing-06;
+    margin: $spacing-06 0;
+    font-style: italic;
+    @include type-style('body-long-02');
+  }
+
+  // Toggle Section
+  .toggle-section {
+    background: #e5f6ff;
+    border: 1px solid $link-primary;
+    border-left: 4px solid $link-primary;
+    padding: $spacing-06;
+    margin-bottom: $spacing-06;
+  }
+
+  .toggle-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $spacing-04;
+
+    h4 {
+      @include type-style('heading-compact-02');
+      color: $link-primary;
+      margin: 0;
+    }
+  }
+
+  .toggle-description {
+    @include type-style('body-long-01');
+    line-height: 1.5;
+  }
+
+  // Benefits Grid
+  .benefits-grid {
+    margin-bottom: $spacing-06;
+    row-gap: $spacing-05;
+  }
+
+  .benefit-card {
+    background: $layer;
+    border: 1px solid $border-subtle;
+    padding: $spacing-06;
+    height: 100%;
+
+    h5 {
+      @include type-style('heading-compact-02');
+      margin: $spacing-04 0 $spacing-03 0;
+    }
+
+    p {
+      @include type-style('body-long-01');
+      color: $text-secondary;
+      line-height: 1.5;
+    }
+  }
+
+  // Config Grid
+  .config-grid {
+    row-gap: $spacing-05;
+  }
+
+  .config-card {
+    background: $layer;
+    border: 1px solid $border-subtle;
+    padding: $spacing-06;
+    height: 100%;
+
+    h5 {
+      @include type-style('heading-compact-02');
+      margin-bottom: $spacing-03;
+    }
+
+    p {
+      @include type-style('body-long-01');
+      color: $text-secondary;
+      margin-bottom: $spacing-05;
+      line-height: 1.5;
+    }
+  }
+}
+
+// Made with Bob

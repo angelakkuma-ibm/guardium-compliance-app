@@ -1,0 +1,488 @@
+@use '@carbon/react/scss/spacing' as *;
+@use '@carbon/react/scss/theme' as *;
+@use '@carbon/react/scss/type' as *;
+
+.compliance-monitoring-page {
+  .trial-banner {
+    background: linear-gradient(90deg, #8a3ffc 0%, #a56eff 100%);
+    color: white;
+    padding: $spacing-05 0;
+    margin-bottom: $spacing-05;
+
+    .banner-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: $spacing-05;
+    }
+
+    .banner-left {
+      display: flex;
+      align-items: center;
+      gap: $spacing-05;
+      flex: 1;
+
+      .banner-icon {
+        flex-shrink: 0;
+      }
+
+      .banner-text {
+        display: flex;
+        flex-direction: column;
+        gap: $spacing-02;
+
+        .banner-title {
+          @include type-style('heading-02');
+          color: white;
+        }
+
+        .banner-subtitle {
+          @include type-style('body-short-01');
+          color: rgba(255, 255, 255, 0.9);
+        }
+      }
+    }
+
+    .banner-right {
+      display: flex;
+      align-items: center;
+      gap: $spacing-03;
+      flex-shrink: 0;
+    }
+  }
+
+  padding: 0 $spacing-05 $spacing-05;
+
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: $spacing-07;
+    gap: $spacing-06;
+
+    .header-left {
+      flex: 1;
+
+      h1 {
+        @include type-style('heading-05');
+        margin: 0 0 $spacing-03 0;
+      }
+
+      .header-subtitle {
+        @include type-style('body-long-01');
+        color: $text-secondary;
+        margin: 0;
+        max-width: 600px;
+      }
+    }
+
+    .header-actions {
+      display: flex;
+      gap: $spacing-03;
+      align-items: center;
+      flex-shrink: 0;
+    }
+  }
+
+  .stats-section {
+    margin-bottom: $spacing-06;
+
+    .stats-section-title {
+      @include type-style('heading-03');
+      margin-bottom: $spacing-05;
+      color: $text-primary;
+    }
+
+    .stats-bar {
+      background-color: $layer-01;
+      padding: $spacing-05;
+      border-radius: 4px;
+      display: flex;
+      gap: $spacing-05;
+      flex-wrap: wrap;
+
+      .stat-item {
+        text-align: center;
+        padding: $spacing-03;
+        flex: 1;
+        min-width: 120px;
+
+        .stat-label {
+          @include type-style('label-01');
+          color: $text-secondary;
+          margin-bottom: $spacing-02;
+        }
+
+        .stat-value {
+          @include type-style('heading-05');
+          color: $text-primary;
+          font-weight: 600;
+        }
+      }
+    }
+
+    .database-stats {
+      .stat-item {
+        flex: 1;
+        min-width: 150px;
+      }
+    }
+
+    .policy-stats {
+      .stat-item {
+        flex: 0 1 auto;
+        min-width: 100px;
+      }
+    }
+  }
+
+  .tab-content {
+    padding-top: $spacing-05;
+  }
+
+  .setup-card {
+    padding: $spacing-06;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    h3 {
+      @include type-style('heading-03');
+      margin-bottom: $spacing-03;
+    }
+
+    p {
+      @include type-style('body-long-01');
+      color: $text-secondary;
+      margin-bottom: $spacing-05;
+      flex: 1;
+    }
+  }
+
+  .frameworks-card {
+    padding: $spacing-06;
+    margin-bottom: $spacing-06;
+    background: linear-gradient(135deg, $layer-01 0%, $layer-accent-01 100%);
+
+    .frameworks-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: $spacing-05;
+
+      .frameworks-title {
+        display: flex;
+        align-items: center;
+        gap: $spacing-03;
+
+        svg {
+          fill: $icon-primary;
+        }
+
+        h3 {
+          @include type-style('heading-03');
+          margin: 0;
+        }
+      }
+    }
+
+    p {
+      @include type-style('body-long-01');
+      color: $text-secondary;
+      margin: 0;
+    }
+  }
+
+  .get-started-section {
+    margin-bottom: $spacing-06;
+
+    h2 {
+      @include type-style('heading-04');
+      margin-bottom: $spacing-03;
+    }
+
+    .section-subtitle {
+      @include type-style('body-long-01');
+      color: $text-secondary;
+      margin: 0;
+    }
+  }
+
+  .get-started-card {
+    padding: $spacing-06;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    .card-icon-wrapper {
+      width: 48px;
+      height: 48px;
+      background-color: $layer-accent-01;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: $spacing-05;
+
+      svg {
+        fill: $icon-primary;
+      }
+    }
+
+    h3 {
+      @include type-style('heading-03');
+      margin-bottom: $spacing-03;
+    }
+
+    .card-description {
+      @include type-style('body-long-01');
+      color: $text-secondary;
+      margin-bottom: $spacing-06;
+    }
+
+    .report-list,
+    .database-list {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: $spacing-04;
+      margin-bottom: $spacing-06;
+    }
+
+    .report-item {
+      display: flex;
+      align-items: center;
+      gap: $spacing-03;
+      padding: $spacing-03 0;
+
+      .check-icon {
+        fill: $support-success;
+        flex-shrink: 0;
+      }
+
+      span {
+        @include type-style('body-short-01');
+        flex: 1;
+      }
+    }
+
+    .database-item {
+      display: flex;
+      align-items: center;
+      gap: $spacing-04;
+      padding: $spacing-03 0;
+
+      .db-badge {
+        width: 40px;
+        height: 40px;
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        @include type-style('label-01');
+        font-weight: 600;
+        color: white;
+        flex-shrink: 0;
+
+        &.mysql {
+          background-color: #dd8a00;
+        }
+
+        &.postgres {
+          background-color: #336791;
+        }
+      }
+
+      .db-info {
+        flex: 1;
+
+        .db-name {
+          @include type-style('body-short-01');
+          font-weight: 600;
+          margin-bottom: $spacing-01;
+        }
+
+        .db-region {
+          @include type-style('label-01');
+          color: $text-secondary;
+        }
+      }
+
+      .db-status {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        flex-shrink: 0;
+
+        &.active {
+          background-color: $support-success;
+        }
+      }
+    }
+
+    .more-items {
+      @include type-style('body-short-01');
+      color: $text-secondary;
+      padding: $spacing-03 0;
+    }
+
+    .card-action-button {
+      margin-top: auto;
+      width: 100%;
+    }
+  }
+
+  .database-table-section {
+    margin-top: $spacing-06;
+
+    .toolbar-buttons {
+      display: flex;
+      gap: $spacing-02;
+      align-items: center;
+
+      .toolbar-divider {
+        color: $border-subtle;
+        margin: 0 $spacing-03;
+      }
+    }
+
+    .toolbar-options {
+      display: flex;
+      gap: $spacing-05;
+      margin-left: $spacing-05;
+
+      .toolbar-link {
+        @include type-style('body-short-01');
+      }
+    }
+
+    .toolbar-checkboxes {
+      display: flex;
+      gap: $spacing-05;
+      margin-left: auto;
+      margin-right: $spacing-05;
+    }
+
+    .table-footer {
+      padding: $spacing-03 $spacing-05;
+      background-color: $layer-01;
+      border-top: 1px solid $border-subtle;
+      @include type-style('label-01');
+      color: $text-secondary;
+    }
+  }
+
+  .compliance-card {
+    padding: $spacing-05;
+    height: 100%;
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: $spacing-05;
+      padding-bottom: $spacing-03;
+      border-bottom: 1px solid $border-subtle;
+
+      h3 {
+        @include type-style('heading-02');
+        margin: 0;
+        flex: 1;
+      }
+    }
+
+    .card-content {
+      display: flex;
+      flex-direction: column;
+      gap: $spacing-03;
+    }
+
+    .status-message {
+      display: flex;
+      align-items: center;
+      gap: $spacing-03;
+      padding: $spacing-03;
+      border-radius: 4px;
+
+      &.error {
+        background-color: $support-error-inverse;
+        color: $text-error;
+
+        svg {
+          fill: $support-error;
+        }
+      }
+
+      &.warning {
+        background-color: $support-warning-inverse;
+        color: $text-primary;
+
+        svg {
+          fill: $support-warning;
+        }
+      }
+
+      span {
+        @include type-style('body-short-01');
+        flex: 1;
+      }
+    }
+
+    .monitoring-status {
+      display: flex;
+      align-items: center;
+      gap: $spacing-03;
+      color: $text-secondary;
+
+      svg {
+        fill: $support-success;
+      }
+
+      span {
+        @include type-style('body-short-01');
+      }
+    }
+
+    .info-item {
+      @include type-style('label-01');
+      color: $text-secondary;
+    }
+
+    .features {
+      display: flex;
+      flex-direction: column;
+      gap: $spacing-02;
+      margin-top: $spacing-03;
+
+      .feature-item {
+        display: flex;
+        align-items: center;
+        gap: $spacing-03;
+
+        svg {
+          fill: $support-success;
+        }
+
+        span {
+          @include type-style('body-short-01');
+        }
+      }
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: $spacing-05;
+      padding-top: $spacing-03;
+      border-top: 1px solid $border-subtle;
+
+      span {
+        @include type-style('label-01');
+        color: $text-secondary;
+      }
+    }
+  }
+}
+
+// Made with Bob

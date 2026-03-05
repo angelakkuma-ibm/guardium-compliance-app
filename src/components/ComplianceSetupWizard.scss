@@ -1,0 +1,226 @@
+@use '@carbon/react/scss/spacing' as *;
+@use '@carbon/react/scss/theme' as *;
+@use '@carbon/react/scss/type' as *;
+
+.compliance-setup-wizard {
+  .wizard-step-content {
+    padding: $spacing-05;
+
+    .step-intro {
+      margin-bottom: $spacing-05;
+    }
+
+    .step-question {
+      @include type-style('heading-02');
+      margin-bottom: $spacing-05;
+      margin-top: $spacing-06;
+    }
+
+    .activity-list {
+      margin-left: $spacing-06;
+      margin-bottom: $spacing-05;
+
+      li {
+        margin-bottom: $spacing-03;
+      }
+    }
+
+    .note-text {
+      background-color: $layer-01;
+      padding: $spacing-05;
+      margin-bottom: $spacing-05;
+      border-left: 3px solid $border-interactive;
+    }
+
+    .important-note {
+      margin-top: $spacing-06;
+      padding: $spacing-05;
+      background-color: $layer-01;
+      border-left: 3px solid $support-warning;
+    }
+
+    .policy-dropdown {
+      margin-top: $spacing-05;
+      max-width: 400px;
+    }
+
+    .alert-section {
+      margin-top: $spacing-07;
+      padding-top: $spacing-06;
+      border-top: 1px solid $border-subtle;
+
+      h4 {
+        @include type-style('heading-02');
+        margin-bottom: $spacing-05;
+      }
+
+      .cds--dropdown {
+        max-width: 400px;
+        margin-bottom: $spacing-05;
+      }
+
+      .cds--radio-button-group {
+        margin-bottom: $spacing-05;
+      }
+
+      .alert-receiver {
+        display: flex;
+        gap: $spacing-03;
+        align-items: flex-end;
+        margin-top: $spacing-05;
+
+        .cds--text-input__field-wrapper {
+          flex: 1;
+          max-width: 400px;
+        }
+      }
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: $spacing-05;
+      margin-right: auto;
+
+      a {
+        white-space: nowrap;
+      }
+    }
+
+    .table-footer {
+      padding: $spacing-03 $spacing-05;
+      background-color: $layer-01;
+      border-top: 1px solid $border-subtle;
+      @include type-style('label-01');
+      color: $text-secondary;
+    }
+
+    .csv-import-section {
+      margin-top: $spacing-06;
+
+      p {
+        margin-bottom: $spacing-05;
+      }
+
+      .file-upload-section {
+        display: flex;
+        gap: $spacing-03;
+        align-items: flex-end;
+        margin-bottom: $spacing-05;
+
+        .cds--text-input__field-wrapper {
+          flex: 1;
+          max-width: 400px;
+        }
+      }
+
+      .cds--text-input,
+      .cds--dropdown {
+        max-width: 400px;
+        margin-bottom: $spacing-05;
+      }
+
+      .table-list-section {
+        margin-top: $spacing-06;
+        border: 1px solid $border-subtle;
+
+        .table-list-header {
+          display: flex;
+          gap: $spacing-03;
+          padding: $spacing-03 $spacing-05;
+          background-color: $layer-01;
+          border-bottom: 1px solid $border-subtle;
+        }
+
+        .table-list-content {
+          min-height: 200px;
+          background-color: $layer;
+
+          .empty-state {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 200px;
+            color: $text-secondary;
+            @include type-style('body-short-01');
+          }
+        }
+      }
+    }
+
+    .summary-section {
+      margin-top: $spacing-06;
+      margin-bottom: $spacing-07;
+    }
+
+    .summary-item {
+      display: flex;
+      gap: $spacing-05;
+      padding: $spacing-05;
+      margin-bottom: $spacing-03;
+      background-color: $layer-01;
+      border-left: 3px solid transparent;
+
+      &.completed {
+        border-left-color: $support-success;
+
+        .status-icon {
+          color: $support-success;
+        }
+      }
+
+      &.warning {
+        border-left-color: $support-warning;
+
+        .status-icon {
+          color: $support-warning;
+        }
+      }
+
+      .status-icon {
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+
+      .summary-details {
+        flex: 1;
+
+        .summary-title {
+          @include type-style('body-short-01');
+          font-weight: 600;
+          margin-bottom: $spacing-02;
+        }
+
+        .summary-value {
+          @include type-style('body-short-01');
+          color: $text-secondary;
+          margin-bottom: $spacing-03;
+        }
+
+        a {
+          @include type-style('label-01');
+        }
+      }
+    }
+
+    .required-actions {
+      margin-top: $spacing-07;
+      padding-top: $spacing-06;
+      border-top: 1px solid $border-subtle;
+
+      p {
+        margin-bottom: $spacing-05;
+      }
+    }
+  }
+
+  // Override CreateTearsheet styles for better spacing
+  .cds--tearsheet__content {
+    padding: 0;
+  }
+
+  .cds--tearsheet-create__step {
+    padding: $spacing-06;
+  }
+}
+
+// Made with Bob

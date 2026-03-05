@@ -1,0 +1,145 @@
+@use '@carbon/react/scss/spacing' as *;
+@use '@carbon/react/scss/theme' as *;
+@use '@carbon/react/scss/type' as *;
+
+.framework-explorer {
+  padding: $spacing-06;
+  background-color: $layer;
+
+  &__header {
+    margin-bottom: $spacing-06;
+
+    h1 {
+      @include type-style('heading-04');
+      margin: 0;
+    }
+  }
+
+  &__filters {
+    margin-bottom: $spacing-06;
+    
+    .cds--multi-select,
+    .cds--dropdown {
+      background-color: $field;
+    }
+  }
+
+  &__toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $spacing-05;
+    gap: $spacing-05;
+
+    .cds--search {
+      flex: 1;
+      max-width: 400px;
+    }
+  }
+
+  &__toolbar-actions {
+    display: flex;
+    gap: $spacing-03;
+    align-items: center;
+  }
+
+  // Clean table styling
+  .cds--data-table-container {
+    background-color: $layer;
+    
+    .cds--data-table {
+      background-color: $layer;
+      
+      thead {
+        background-color: $layer-accent;
+      }
+
+      th {
+        background-color: $layer-accent;
+        border-bottom: 1px solid $border-strong;
+        padding: $spacing-04 $spacing-05;
+        @include type-style('heading-compact-01');
+      }
+
+      td {
+        padding: $spacing-04 $spacing-05;
+        border-bottom: 1px solid $border-subtle;
+        @include type-style('body-short-01');
+      }
+
+      tbody tr {
+        background-color: $layer;
+        
+        &:hover {
+          background-color: $layer-hover;
+        }
+      }
+
+      // Checkbox column
+      .cds--table-column-checkbox,
+      .cds--table-column-radio {
+        width: 48px;
+        padding-left: $spacing-05;
+      }
+    }
+  }
+
+  &__pagination {
+    margin-top: $spacing-05;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: $spacing-05 0;
+    border-top: 1px solid $border-subtle;
+  }
+
+  .installed-checkmark {
+    color: $support-success;
+  }
+
+  .not-installed-icon {
+    color: $support-error;
+  }
+
+  .tag-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $spacing-02;
+    align-items: center;
+
+    .cds--tag {
+      margin: 0;
+    }
+  }
+
+  .no-tags {
+    color: $text-secondary;
+    @include type-style('body-short-01');
+  }
+
+  // Responsive adjustments
+  @media (max-width: 672px) {
+    padding: $spacing-05;
+
+    &__toolbar {
+      flex-direction: column;
+      align-items: stretch;
+
+      .cds--search {
+        max-width: none;
+      }
+    }
+
+    &__toolbar-actions {
+      justify-content: flex-end;
+    }
+
+    &__filters {
+      .cds--col {
+        margin-bottom: $spacing-05;
+      }
+    }
+  }
+}
+
+// Made with Bob

@@ -1,0 +1,74 @@
+@use '@carbon/react/scss/spacing' as *;
+@use '@carbon/react/scss/theme' as *;
+@use '@carbon/react/scss/type' as *;
+
+.policy-list {
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: $spacing-07 0 $spacing-05;
+
+    h1 {
+      @include type-style('heading-04');
+      margin-bottom: $spacing-02;
+    }
+
+    p {
+      @include type-style('body-long-01');
+      color: $text-secondary;
+    }
+  }
+
+  &__content {
+    margin-top: $spacing-05;
+  }
+
+  &__toolbar {
+    display: flex;
+    gap: $spacing-03;
+    align-items: flex-end;
+    margin-bottom: $spacing-05;
+    flex-wrap: wrap;
+
+    .cds--search {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .cds--dropdown {
+      min-width: 150px;
+    }
+  }
+
+  &__group {
+    margin-bottom: $spacing-07;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  &__group-title {
+    @include type-style('heading-02');
+    margin-bottom: $spacing-05;
+    padding-bottom: $spacing-03;
+    border-bottom: 1px solid $border-subtle;
+  }
+
+  &__frameworks {
+    display: flex;
+    gap: $spacing-03;
+    flex-wrap: wrap;
+  }
+
+  .cds--tabs {
+    margin-bottom: 0;
+  }
+
+  .cds--tab-content {
+    padding: 0;
+  }
+}
+
+// Made with Bob
